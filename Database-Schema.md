@@ -1,1 +1,1 @@
-![Database Blueprint](./images//db-blueprint.png)
+![Database Blueprint](./images/db-blueprint.png)
