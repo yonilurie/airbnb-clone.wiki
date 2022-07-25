@@ -1,1 +1,1 @@
-![Database Blueprint](../images/db-blueprint.png)
+[https://github.com/yonilurie/backend-project-airbnb/blob/main/images/db-blueprint.png]
