@@ -21,3 +21,4 @@
 
 3. Bookings
 4. Add additional images for reviews and rooms
+5. Search bar to filter through rooms
