@@ -1,3 +1,4 @@
+## Airbnb Redux State Shape
 ```
 store = {
     currentRoom {
