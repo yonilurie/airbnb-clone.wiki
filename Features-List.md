@@ -1,5 +1,19 @@
 # Current Features
 
+### User Authentication
+
+* Login
+  * Users can log in to an existing account. 
+
+* Register
+  * Users can create an account
+  * username and email will be validated and must be unique before form submission
+
+* Demo User 
+  * For demo purposes a demo user option is available for login
+
+
+
 ### Rooms CRUD
 * Create:
    * A registered user can host their own place for others to stay at
