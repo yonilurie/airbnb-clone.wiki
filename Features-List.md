@@ -1,6 +1,6 @@
 # Current Features
 
-# Rooms CRUD
+### Rooms CRUD
 * Create:
    * A registered user can host their own place for others to stay at
 * Read:
@@ -9,7 +9,7 @@
    * A user can update the details of their room at any time
 *Delete :
    * A user can delete their room, this will also remove all bookings and reviews for that room.
-# Reviews CRUD
+### Reviews CRUD
 * Create:
    * A registered user can create a review for a room they have previously stayed at
 * Read:
@@ -19,8 +19,8 @@
 * Delete: 
    * A user can delete their review for a room and will be allowed to create a new review for that room
 
-# Future features
+## Future features
 
-# Bookings
-# Add additional images for reviews and rooms
-# Search bar to filter through rooms
+### Bookings
+### Add additional images for reviews and rooms
+### Search bar to filter through rooms
