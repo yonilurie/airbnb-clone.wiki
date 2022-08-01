@@ -1,4 +1,5 @@
 ## Airbnb Redux State Shape
+
 ```
 store = {
     currentRoom {
@@ -8,36 +9,124 @@ store = {
                 User: { id, firstName, lastName},
                 id.
                 review,
-roomId,
-stars,
-createdAt,
-updatedAt,
-userId
- 
+                roomId,
+                stars,
+                createdAt,
+                updatedAt,
+                userId
             }
-         images: [...Room images]
-        ...Room info
+         images: [imageUrl]
+        address,
+        avgStarRating,
+        city,
+        country,
+        description,
+        id,
+        lat,
+        lng,
+        name,
+        ownerId,
+        previewImage,
+        price,
+        state,
+        createdAt,
+        updatedAt
         }
     }
     rooms: {
-        ...All rooms indexed by roomId
-
-       [roomId]: {
-           ...Room Info
-       }
+        [roomId]: {
+            address,
+            avgStarRating,
+            city,
+            country,
+            description,
+            id,
+            lat,
+            lng,
+            name,
+            ownerId,
+            previewImage,
+            price,
+            state,
+            createdAt,
+            updatedAt
+        }
     }
     session: {
         bookings: {
-            [bookingId]: {...Users bookings info}
+            [bookingId]: {
+                Room: {
+                    Owner: { id, firstName, lastName},
+                    address,
+                    avgStarRating,
+                    city,
+                    country,
+                    description,
+                    id,
+                    lat,
+                    lng,
+                    name,
+                    ownerId,
+                    previewImage,
+                    price,
+                    state,
+                    createdAt,
+                    updatedAt
+                }
+            }
         },
         reviews: {
-            [reviewId]: {...Users reviews info}
+            [reviewId]: {
+                Room: {
+                    address,
+                    city,
+                    country,
+                    id,
+                    lat,
+                    lng,
+                    name,
+                    ownerId,
+                    price,
+                    state,
+                },
+                Owner: {
+                    firstName,
+                    lastName,
+                    id
+                }
+                id,
+                review,
+                roomId,
+                stars,
+                createdAt,
+                updatedAt,
+                userId
+            }
         },
         rooms: {
-            ...Users owned rooms info
+            address,
+                avgStarRating,
+                city,
+                country,
+                description,
+                id,
+                lat,
+                lng,
+                name,
+                ownerId,
+                previewImage,
+                price,
+                state,
+                createdAt,
+                updatedAt
         }
         user: {
-            id, firstName, lastName, email, username
+            id,
+            firstName,
+            lastName,
+            email,
+            username
         }
     },
 }
+```
