@@ -1,4 +1,4 @@
-```js
+```
 store = {
     currentRoom {
         Owner: { id, firstName, lastName},
