@@ -1,4 +1,4 @@
 1. Rooms CRUD
 * Create:
-* * Test
+  * Test
 2. Reviews CRUD
