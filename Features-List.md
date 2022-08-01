@@ -17,7 +17,7 @@
 * Delete: 
    * A user can delete their review for a room and will be allowed to create a new review for that room
 
-#Future features
+# Future features
 
 3. Bookings
 4. Add additional images for reviews and rooms
