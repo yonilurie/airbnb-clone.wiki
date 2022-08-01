@@ -6,7 +6,14 @@ store = {
         Reviews: {
             [reviewId]: {
                 User: { id, firstName, lastName},
-                ...Review info
+                id.
+                review,
+roomId,
+stars,
+createdAt,
+updatedAt,
+userId
+ 
             }
          images: [...Room images]
         ...Room info
