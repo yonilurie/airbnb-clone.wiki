@@ -1,18 +1,18 @@
 1. Rooms CRUD
 * Create:
-  * A registered user can host their own place for others to stay at
+   A registered user can host their own place for others to stay at
 * Read:
-  * Any user can view rooms and their comments, regardless of if they are logged in or not
+   Any user can view rooms and their comments, regardless of if they are logged in or not
 * Update: 
-  * A user can update the details of their room at any time
+   A user can update the details of their room at any time
 *Delete :
-  * A user can delete their room, this will also remove all bookings and reviews for that room.
+   A user can delete their room, this will also remove all bookings and reviews for that room.
 2. Reviews CRUD
 * Create:
-  * A user can create a review for a room they have previously stayed at
+   A user can create a review for a room they have previously stayed at
 * Read:
-  * Any user can see the reviews of any room by visiting its page
+   Any user can see the reviews of any room by visiting its page
 * Update: 
-  * A user can update their review at any time after they have created it
+   A user can update their review at any time after they have created it
 * Delete: 
-  * A user can delete their review for a room and will be allowed to create a new review for that room
+   A user can delete their review for a room and will be allowed to create a new review for that room
