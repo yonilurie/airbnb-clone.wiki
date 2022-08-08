@@ -48,7 +48,7 @@ store = {
             price,
             state,
         }
-    }
+    },
     session: {
         bookings: {
             [bookingId]: {
