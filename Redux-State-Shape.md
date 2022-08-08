@@ -3,19 +3,6 @@
 ```
 store = {
     currentRoom {
-        owner: { id, firstName, lastName},
-        Reviews: {
-            [reviewId]: {
-                User: { id, firstName, lastName},
-                id.
-                review,
-                roomId,
-                stars,
-                createdAt,
-                updatedAt,
-                userId
-            }
-         images: [imageUrl]
         address,
         avgStarRating,
         city,
@@ -31,6 +18,19 @@ store = {
         state,
         createdAt,
         updatedAt
+        owner: { id, firstName, lastName},
+        reviews: {
+            [reviewId]: {
+                guest: { id, firstName, lastName},
+                id,
+                review,
+                roomId,
+                stars,
+                createdAt,
+                updatedAt,
+                userId
+            }
+         images: [imageUrl],
         }
     }
     rooms: {
@@ -52,8 +52,8 @@ store = {
     session: {
         bookings: {
             [bookingId]: {
-                Room: {
-                    Owner: {firstName},      
+                room: {
+                    owner: {firstName},      
                     city,
                     id,
                     previewImage,
@@ -65,7 +65,7 @@ store = {
                 room: {
                     id,
                 },
-                Owner: {
+                owner: {
                     firstName,
                     lastName,
                     id
