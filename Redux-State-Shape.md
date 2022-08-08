@@ -30,7 +30,7 @@ store = {
                 updatedAt,
                 userId
             }
-         images: [imageUrl],
+        images: [imageUrl],
         }
     }
     rooms: {
