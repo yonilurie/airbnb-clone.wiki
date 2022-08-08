@@ -32,7 +32,7 @@ store = {
             }
         images: [imageUrl],
         }
-    }
+    },
     rooms: {
         [roomId]: {
             avgStarRating,
