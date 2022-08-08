@@ -62,7 +62,7 @@ store = {
         },
         reviews: {
             [reviewId]: {
-                Room: {
+                room: {
                     id,
                 },
                 Owner: {
