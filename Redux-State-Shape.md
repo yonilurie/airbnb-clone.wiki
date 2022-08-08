@@ -35,7 +35,6 @@ store = {
     }
     rooms: {
         [roomId]: {
-            address,
             avgStarRating,
             city,
             country,
@@ -48,8 +47,6 @@ store = {
             previewImage,
             price,
             state,
-            createdAt,
-            updatedAt
         }
     }
     session: {
