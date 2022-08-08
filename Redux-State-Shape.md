@@ -3,7 +3,7 @@
 ```
 store = {
     currentRoom {
-        Owner: { id, firstName, lastName},
+        owner: { id, firstName, lastName},
         Reviews: {
             [reviewId]: {
                 User: { id, firstName, lastName},
