@@ -66,16 +66,7 @@ store = {
         reviews: {
             [reviewId]: {
                 Room: {
-                    address,
-                    city,
-                    country,
                     id,
-                    lat,
-                    lng,
-                    name,
-                    ownerId,
-                    price,
-                    state,
                 },
                 Owner: {
                     firstName,
@@ -92,7 +83,7 @@ store = {
             }
         },
         rooms: {
-            address,
+                address,
                 avgStarRating,
                 city,
                 country,
