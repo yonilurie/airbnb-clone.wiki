@@ -56,22 +56,10 @@ store = {
         bookings: {
             [bookingId]: {
                 Room: {
-                    Owner: { id, firstName, lastName},
-                    address,
-                    avgStarRating,
+                    Owner: {firstName},      
                     city,
-                    country,
-                    description,
                     id,
-                    lat,
-                    lng,
-                    name,
-                    ownerId,
                     previewImage,
-                    price,
-                    state,
-                    createdAt,
-                    updatedAt
                 }
             }
         },
