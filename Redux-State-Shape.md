@@ -17,7 +17,7 @@ store = {
         price,
         state,
         createdAt,
-        updatedAt
+        updatedAt,
         owner: { id, firstName, lastName},
         reviews: {
             [reviewId]: {
