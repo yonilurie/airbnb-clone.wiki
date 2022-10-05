@@ -45,6 +45,11 @@
 * Delete: 
    * A user can cancel their booking at any date before their booking start date
 
+### Google Maps API
+* Google Maps API is used to show the location of a room.
+
+### AWS s3
+* AWS is used so users can upload images for their hosted rooms
 
 ## Future features
 ### Search bar to filter through rooms
