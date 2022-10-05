@@ -33,8 +33,18 @@
 * Delete: 
    * A user can delete their review for a room and will be allowed to create a new review for that room
 
-## Future features
 
-### Bookings
-### Add additional images for reviews and rooms
+
+### Bookings CRUD
+* Create:
+   * A registered user can book a stay at a room
+* Read:
+   * A user can see when a room is booked, and a registered user can see their own booking on the my-trips page
+* Update: 
+   * A user can update their booking before their booking begins
+* Delete: 
+   * A user can cancel their booking at any date before their booking start date
+
+
+## Future features
 ### Search bar to filter through rooms
